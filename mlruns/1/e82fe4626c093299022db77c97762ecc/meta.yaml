@@ -1,0 +1,8 @@
+artifact_uri: mlruns/1/e82fe4626c093299022db77c97762ecc/artifacts
+end_time: 1774906155806
+experiment_id: '1'
+lifecycle_stage: active
+run_id: e82fe4626c093299022db77c97762ecc
+run_uuid: e82fe4626c093299022db77c97762ecc
+start_time: 1774906110806
+status: FINISHED

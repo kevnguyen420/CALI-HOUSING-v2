@@ -1,0 +1,51 @@
+# ── Data files (tracked by DVC, not Git) ──────────────────────────────────
+# Ignore actual data files but NOT .dvc pointer files
+data/*.csv
+data/*.parquet
+data/*.json
+data/*.zip
+
+# ── Model artifacts ────────────────────────────────────────────────────────
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.h5
+
+# ── MLflow tracking (local runs) ──────────────────────────────────────────
+# mlruns/ — NOT ignored; committed to show 5 experiment runs for reviewer
+mlartifacts/
+
+# ── Generated reports ─────────────────────────────────────────────────────
+reports/*.html
+
+# ── Python caches ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Environments ──────────────────────────────────────────────────────────
+.env
+.venv
+venv/
+env/
+
+# ── IDEs ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── OS ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── DVC internals (cache stays local, not in Git) ─────────────────────────
+.dvc/cache/
+.dvc/tmp/
+
+# ── Temporary experiment configs ──────────────────────────────────────────
+configs/_experiment_temp.yaml

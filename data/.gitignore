@@ -1,0 +1,6 @@
+# Git ignores the actual data files — they are tracked by DVC.
+# The .dvc pointer files (e.g. housing_raw.csv.dvc) ARE committed to Git.
+*.csv
+*.parquet
+*.json
+!*.dvc

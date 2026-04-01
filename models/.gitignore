@@ -1,0 +1,6 @@
+# Model artifacts tracked by DVC or excluded from version control entirely.
+*.pkl
+*.joblib
+*.pt
+*.h5
+*.onnx

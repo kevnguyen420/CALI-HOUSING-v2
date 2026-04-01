@@ -1,0 +1,4 @@
+[core]
+    autostage = true
+[remote "local_remote"]
+    url = /tmp/dvc_remote

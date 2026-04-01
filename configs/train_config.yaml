@@ -1,0 +1,53 @@
+# configs/train_config.yaml
+# All training settings live here — the training script reads this file,
+# so you never need to edit Python to change hyperparameters.
+
+data:
+  raw_path: data/housing_raw.csv
+  processed_path: data/housing_processed.csv
+  reference_path: data/reference.csv
+  production_path: data/production.csv
+  test_size: 0.2
+  random_state: 42
+
+features:
+  numeric:
+    - MedInc
+    - HouseAge
+    - AveRooms
+    - AveBedrms
+    - Population
+    - AveOccup
+    - Latitude
+    - Longitude
+  categorical:
+    - OceanProximity
+  target: MedHouseVal
+
+preprocessing:
+  missing_value_strategy: median   # median | mean | drop
+  outlier_clip_quantile: 0.99      # clip numeric features at this quantile
+
+model:
+  type: RandomForestRegressor      # RandomForestRegressor | GradientBoostingRegressor | Ridge
+  n_estimators: 100
+  max_depth: 10
+  min_samples_split: 5
+  min_samples_leaf: 2
+  random_state: 42
+
+evaluation:
+  primary_metric: rmse
+  additional_metrics:
+    - mae
+    - r2
+  rmse_threshold: 0.70             # CI/CD fails if RMSE exceeds this
+  r2_threshold: 0.75               # CI/CD fails if R² is below this
+
+mlflow:
+  experiment_name: california_housing
+  tracking_uri: mlruns             # local folder; swap for a remote URI in production
+
+drift:
+  threshold: 0.3                   # exit code 1 if drift share exceeds this fraction
+  report_path: reports/drift_report.html

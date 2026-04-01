@@ -1,0 +1,7 @@
+artifact_location: mlruns/1
+creation_time: 1774907010771
+experiment_id: '1'
+last_update_time: 1774907010771
+lifecycle_stage: active
+name: california_housing
+tags: {}

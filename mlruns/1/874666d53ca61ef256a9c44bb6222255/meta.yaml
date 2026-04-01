@@ -1,0 +1,8 @@
+artifact_uri: mlruns/1/874666d53ca61ef256a9c44bb6222255/artifacts
+end_time: 1774906755835
+experiment_id: '1'
+lifecycle_stage: active
+run_id: 874666d53ca61ef256a9c44bb6222255
+run_uuid: 874666d53ca61ef256a9c44bb6222255
+start_time: 1774906710835
+status: FINISHED
